@@ -38,6 +38,9 @@ export function mountWidget(config) {
   let lastSendAt = 0;
   let isBusy = false;
   let activeLeadTopic = '';
+  let userMessageCount = 0;
+  let hasAutoOpenedLeadPopup = false;
+  let hasSubmittedLead = false;
 
   const brandColor = safeHexColor(theme.primary_color, '#0f766e');
   const container = document.createElement('div');
@@ -198,6 +201,7 @@ export function mountWidget(config) {
       window.open(`https://wa.me/${waTarget}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
     }
 
+    hasSubmittedLead = true;
     closeLeadModal();
     modalFormEl.reset();
     appendMessage('bot', `Thanks **${name}**! Your inquiry (${phone}) is ready—our desk will reach out on WhatsApp shortly.`);
@@ -217,6 +221,7 @@ export function mountWidget(config) {
 
     isBusy = true;
     sendBtn.disabled = true;
+    userMessageCount += 1;
 
     appendMessage('user', trimmed);
     history.push({ role: 'user', text: trimmed });
@@ -264,8 +269,13 @@ export function mountWidget(config) {
       appendMessage('bot', finalReply.text);
       history.push({ role: 'assistant', text: finalReply.text });
 
-      if (finalReply.showLeadForm) {
+      const shouldShowPill = userMessageCount >= 2 || finalReply.showLeadForm;
+      if (shouldShowPill) {
         appendLeadTriggerPill(finalReply.leadContext);
+      }
+
+      if (userMessageCount === 2 && !hasAutoOpenedLeadPopup && !hasSubmittedLead) {
+        hasAutoOpenedLeadPopup = true;
         const popupDelay = prefersReducedMotion() ? 60 : 280;
         setTimeout(() => openLeadModal(finalReply.leadContext), popupDelay);
       }
