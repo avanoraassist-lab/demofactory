@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "luxe-salon-demo-4c8e1b9a",
+    "business_name": "Luxe Aura Studio",
+    "niche": "salon-spa",
+    "city": "New Delhi",
+    "tagline": "Precision Hair, Keratin & Bridal Makeovers in Rajouri Garden",
+    "created_at": "2026-12-04"
+  },
+  {
+    "slug": "the-gym-rajouri-garden-7f3a9c2b",
+    "business_name": "THE GYM Health Planet",
+    "niche": "gym-fitness",
+    "city": "New Delhi",
+    "tagline": "Unisex Fitness, Strength Training, Group Classes & Steam/Sauna in Rajouri Garden",
+    "created_at": "2026-12-05"
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "niche": "dental-skin-clinic",
+  "display_name": "Dental & Skin Clinic",
+  "default_theme": {
+    "mode": "light",
+    "primary_color": "#0F766E",
+    "accent_color": "#14B8A6",
+    "font_style": "modern"
+  },
+  "default_quick_replies": [
+    "Treatments & Consultation",
+    "Timings & Location",
+    "Consultation Fee",
+    "Book Appointment"
+  ],
+  "booking_trigger_keywords": [
+    "book", "appointment", "consult", "consultation", "slot", "doctor", "dentist", "dermatologist", "visit", "checkup", "schedule"
+  ],
+  "objection_handlers": [
+    {
+      "keywords": ["pain", "painful", "hurt", "scared", "needle", "anesthesia", "gentle"],
+      "response": "Comfort is our top priority—we use gentle, modern techniques and local numbing wherever needed so procedures are virtually painless. Want to leave your WhatsApp number for a quick call with the clinic?"
+    },
+    {
+      "keywords": ["expensive", "costly", "emi", "installment", "budget", "insurance", "cheaper"],
+      "response": "We keep pricing transparent after a quick initial checkup so you only pay for what you actually need. Drop your name and WhatsApp number and we'll share estimated ranges before you visit."
+    },
+    {
+      "keywords": ["safe", "sterile", "hygiene", "autoclave", "certified", "qualified", "experience"],
+      "response": "All instruments undergo strict sterilization protocols and treatments are handled by qualified specialists. Share your WhatsApp number if you'd like to speak directly with our clinic coordinator."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "clinic-hours",
+      "category": "Timings",
+      "question": "What are the clinic timings and open days?",
+      "answer": null,
+      "keywords": ["timing", "timings", "hours", "open", "close", "sunday", "evening", "morning", "when", "weekend"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-location",
+      "category": "Location",
+      "question": "Where is the clinic located?",
+      "answer": null,
+      "keywords": ["location", "address", "where", "map", "directions", "landmark", "sector", "floor", "near"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-consult-fee",
+      "category": "Pricing",
+      "question": "What is the consultation or checkup fee?",
+      "answer": null,
+      "keywords": ["consultation", "consult", "checkup", "check up", "fee", "fees", "charges", "opd", "visit", "cost", "price"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-doctor",
+      "category": "Doctors",
+      "question": "Who are the doctors and what are their qualifications?",
+      "answer": null,
+      "keywords": ["doctor", "doctors", "dr", "dentist", "dermatologist", "specialist", "qualification", "experience", "mds", "md", "bds"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-dental-services",
+      "category": "Treatments",
+      "question": "What dental or skin treatments do you offer?",
+      "answer": null,
+      "keywords": ["treatment", "treatments", "services", "rct", "root canal", "scaling", "cleaning", "whitening", "braces", "aligners", "implant", "filling", "extraction", "laser", "peel", "prp", "acne", "botox", "hydrafacial"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-procedure-cost",
+      "category": "Pricing",
+      "question": "How much does a specific procedure (RCT, aligners, laser, peel) cost?",
+      "answer": null,
+      "keywords": ["how much", "price", "cost", "rate", "rct cost", "implant cost", "braces cost", "aligner cost", "laser cost", "whitening cost"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "clinic-emergency",
+      "category": "Urgent Care",
+      "question": "Do you handle emergency toothache or same-day urgent visits?",
+      "answer": null,
+      "keywords": ["emergency", "urgent", "pain", "toothache", "swelling", "bleeding", "broken", "today", "same day", "immediate"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "clinic-appointment-required",
+      "category": "Booking",
+      "question": "Do I need to book an appointment in advance?",
+      "answer": null,
+      "keywords": ["appointment", "walkin", "walk-in", "walk in", "prior", "advance", "wait"],
+      "show_on_page": true,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "clinic-emi-payment",
+      "category": "Payment",
+      "question": "Do you accept UPI, cards, or EMI/installments?",
+      "answer": null,
+      "keywords": ["emi", "installment", "payment", "upi", "card", "cash", "insurance", "reimbursement", "bill"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-kids",
+      "category": "Patients",
+      "question": "Do you treat children and senior citizens?",
+      "answer": null,
+      "keywords": ["kids", "child", "children", "pediatric", "elderly", "senior", "family"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-xray",
+      "category": "Diagnostics",
+      "question": "Is digital X-ray or skin analysis available in-clinic?",
+      "answer": null,
+      "keywords": ["xray", "x-ray", "scan", "rvg", "opg", "analysis", "diagnosis", "test"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-sterilization",
+      "category": "Hygiene",
+      "question": "What sterilization and safety standards do you follow?",
+      "answer": null,
+      "keywords": ["sterilization", "autoclave", "hygiene", "clean", "safe", "disposable"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-followup",
+      "category": "Care",
+      "question": "Are follow-up visits included after treatment?",
+      "answer": null,
+      "keywords": ["followup", "follow-up", "follow up", "aftercare", "warranty", "guarantee"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-parking",
+      "category": "Location",
+      "question": "Is parking or wheelchair access available?",
+      "answer": null,
+      "keywords": ["parking", "wheelchair", "lift", "elevator", "ground floor", "car"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "clinic-contact",
+      "category": "Contact",
+      "question": "How can I reach the clinic directly on phone or WhatsApp?",
+      "answer": null,
+      "keywords": ["phone", "call", "number", "whatsapp", "contact", "reception", "desk"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    }
+  ]
+}

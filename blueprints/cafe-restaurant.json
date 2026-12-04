@@ -1,0 +1,170 @@
+{
+  "niche": "cafe-restaurant",
+  "display_name": "Cafe & Restaurant",
+  "default_theme": {
+    "mode": "dark",
+    "primary_color": "#D97706",
+    "accent_color": "#F59E0B",
+    "font_style": "editorial"
+  },
+  "default_quick_replies": [
+    "Menu & Must-Try",
+    "Timings & Location",
+    "Table / Group Booking",
+    "Order / Delivery"
+  ],
+  "booking_trigger_keywords": [
+    "book", "table", "reserve", "reservation", "party", "birthday", "group", "event", "catering", "seating"
+  ],
+  "objection_handlers": [
+    {
+      "keywords": ["wait", "waiting", "crowded", "rush", "weekend", "seat"],
+      "response": "Weekend evenings can get busy! Drop your name and WhatsApp number with your group size and preferred time so we can check/hold a table for you."
+    },
+    {
+      "keywords": ["jain", "vegan", "allergy", "gluten", "spicy", "custom", "veg", "halal"],
+      "response": "We are happy to customize spice levels or clarify dietary options before you order. Share your WhatsApp number or ask our team when reserving!"
+    },
+    {
+      "keywords": ["expensive", "cost", "budget", "combo", "group", "bill"],
+      "response": "We have great combos and sharing platters for groups. Leave your WhatsApp number and group size if you'd like us to suggest a custom group menu!"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "cafe-hours",
+      "category": "Timings",
+      "question": "What are your opening and closing hours?",
+      "answer": null,
+      "keywords": ["timing", "timings", "hours", "open", "close", "late", "night", "breakfast", "lunch", "dinner", "when"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-location",
+      "category": "Location",
+      "question": "Where are you located?",
+      "answer": null,
+      "keywords": ["location", "address", "where", "map", "directions", "near", "landmark", "market"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-menu-specials",
+      "category": "Menu",
+      "question": "What are your signature dishes, drinks, and price range?",
+      "answer": null,
+      "keywords": ["menu", "dish", "dishes", "food", "coffee", "drinks", "special", "bestseller", "must try", "recommend", "price", "cost", "budget", "for two"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-veg-dietary",
+      "category": "Dietary",
+      "question": "Do you serve pure veg, Jain, vegan, or non-veg options?",
+      "answer": null,
+      "keywords": ["veg", "vegetarian", "non-veg", "nonveg", "pure veg", "jain", "vegan", "eggless", "halal", "gluten"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-table-booking",
+      "category": "Reservations",
+      "question": "Can I reserve a table or book for a birthday/group party?",
+      "answer": null,
+      "keywords": ["table", "reserve", "reservation", "book", "birthday", "anniversary", "party", "group", "celebration", "decor"],
+      "show_on_page": true,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "cafe-delivery",
+      "category": "Delivery",
+      "question": "Do you offer takeaway or delivery (Swiggy / Zomato / direct)?",
+      "answer": null,
+      "keywords": ["delivery", "deliver", "swiggy", "zomato", "takeaway", "pickup", "order", "home"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-wifi-work",
+      "category": "Ambience",
+      "question": "Do you have Wi-Fi, plug points, or outdoor/rooftop seating?",
+      "answer": null,
+      "keywords": ["wifi", "wi-fi", "work", "laptop", "plug", "charging", "outdoor", "rooftop", "ambience", "vibe", "music", "live"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-parking",
+      "category": "Location",
+      "question": "Is parking or valet available?",
+      "answer": null,
+      "keywords": ["parking", "valet", "car", "bike"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-catering",
+      "category": "Events",
+      "question": "Do you offer catering or bulk party orders?",
+      "answer": null,
+      "keywords": ["catering", "bulk", "office", "corporate", "event", "boxes"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "cafe-pet-friendly",
+      "category": "Policies",
+      "question": "Are you pet-friendly or family/kid-friendly?",
+      "answer": null,
+      "keywords": ["pet", "dog", "cat", "friendly", "family", "kids", "high chair"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-payment",
+      "category": "Payment",
+      "question": "What payment methods do you accept (UPI, cards, Dineout/Zomato)?",
+      "answer": null,
+      "keywords": ["pay", "payment", "upi", "card", "cash", "dineout", "zomato gold", "eazydiner", "discount"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-alcohol-hookah",
+      "category": "Menu",
+      "question": "Do you serve mocktails, cocktails, or specialty beverages?",
+      "answer": null,
+      "keywords": ["drink", "drinks", "mocktail", "cocktail", "alcohol", "bar", "beer", "brew", "shake", "boba", "matcha"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-smoking",
+      "category": "Policies",
+      "question": "Is there a smoking zone?",
+      "answer": null,
+      "keywords": ["smoke", "smoking", "sheesha", "hookah", "zone"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-halal-allergies",
+      "category": "Dietary",
+      "question": "Can you customize dishes for allergies or spice preferences?",
+      "answer": null,
+      "keywords": ["allergy", "nuts", "dairy", "spicy", "mild", "customize"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "cafe-contact",
+      "category": "Contact",
+      "question": "How can I call or WhatsApp the restaurant directly?",
+      "answer": null,
+      "keywords": ["phone", "call", "number", "whatsapp", "contact", "instagram"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    }
+  ]
+}

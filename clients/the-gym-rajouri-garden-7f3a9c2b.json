@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "slug": "the-gym-rajouri-garden-7f3a9c2b",
+    "business_name": "THE GYM Health Planet",
+    "niche": "gym-fitness",
+    "tagline": "Unisex Fitness, Strength Training, Group Classes & Steam/Sauna in Rajouri Garden",
+    "city": "New Delhi",
+    "area": "Rajouri Garden",
+    "preview_banner_text": "Interactive Preview built for THE GYM Health Planet (Rajouri Garden)",
+    "created_at": "2026-12-05"
+  },
+  "theme": {
+    "mode": "dark",
+    "primary_color": "#F97316",
+    "accent_color": "#FACC15",
+    "font_style": "bold"
+  },
+  "hero": {
+    "badge": "Rajouri Garden · J-5 Block, Major Sudesh Kumar Marg",
+    "headline": "Train Stronger at Rajouri Garden's Full-Floor Fitness Hub.",
+    "subheadline": "Modern strength & cardio equipment, certified personal trainers, Zumba & Power Yoga classes, plus steam & sauna recovery—all under one roof.",
+    "primary_cta_text": "Book Free Visit / Trial",
+    "secondary_cta_text": "Ask AI Receptionist",
+    "trust_highlights": [
+      "Unisex Fitness & Transformation Center",
+      "Zumba, Aerobics & Power Yoga",
+      "Steam & Sauna Facilities"
+    ]
+  },
+  "services": [
+    {
+      "category": "Membership",
+      "name": "Strength & Cardio Floor Access",
+      "price": null,
+      "duration": "Monthly / Quarterly / Annual",
+      "description": "Spacious unisex workout floor equipped with modern strength machines, free weights, and cardio stations.",
+      "popular": true
+    },
+    {
+      "category": "Coaching",
+      "name": "Personal Training & Weight Management",
+      "price": null,
+      "duration": "1-on-1 Sessions",
+      "description": "Guided weight loss, muscle gain, and form coaching tailored by certified trainers.",
+      "popular": true
+    },
+    {
+      "category": "Group Classes",
+      "name": "Zumba, Aerobics & Power Yoga",
+      "price": null,
+      "duration": "Scheduled Batches",
+      "description": "Energetic group fitness sessions designed for stamina, flexibility, and fat burn.",
+      "popular": false
+    },
+    {
+      "category": "Recovery",
+      "name": "Steam & Sauna Rooms",
+      "price": null,
+      "duration": "Post-Workout",
+      "description": "Dedicated steam and sauna recovery amenities for post-training relaxation.",
+      "popular": false
+    }
+  ],
+  "reviews": {
+    "rating": 3.9,
+    "review_count": "300+ directory reviews",
+    "items": []
+  },
+  "faqs": [
+    {
+      "id": "gym-hours",
+      "category": "Timings",
+      "question": "What are the gym timings?",
+      "answer": "THE GYM Health Planet Rajouri Garden typically operates Monday to Saturday from 6:00 AM to 10:00 PM. Drop your WhatsApp number below to confirm today's Sunday/holiday schedule.",
+      "keywords": ["timing", "timings", "hours", "open", "close", "morning", "evening", "night", "sunday", "holiday"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-location",
+      "category": "Location",
+      "question": "Where is the gym located?",
+      "answer": "We are located at J-5 Block, Major Sudesh Kumar Marg (near Kotak Mahindra Bank), Rajouri Garden, New Delhi 110027—convenient from Rajouri Garden and Tagore Garden.",
+      "keywords": ["location", "address", "where", "map", "directions", "near", "landmark", "sector", "floor", "rajouri", "tagore", "kotak", "j-5", "sudesh"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-membership-plans",
+      "category": "Pricing",
+      "question": "What are the monthly, quarterly, and annual membership fees?",
+      "answer": null,
+      "keywords": ["fee", "fees", "price", "pricing", "plan", "plans", "membership", "monthly", "quarterly", "yearly", "annual", "cost", "charges", "rate"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "gym-free-trial",
+      "category": "Trial",
+      "question": "Can I take a free trial or day pass before joining?",
+      "answer": null,
+      "keywords": ["trial", "free", "demo", "day pass", "single day", "guest", "try", "visit", "tour"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "gym-personal-training",
+      "category": "Training",
+      "question": "Do you offer personal training (PT) and weight management plans?",
+      "answer": "Yes! We offer 1-on-1 personal training along with structured weight loss and muscle gain programs. Share your Name & WhatsApp number to get PT package rates.",
+      "keywords": ["pt", "personal trainer", "personal training", "coach", "diet", "nutrition", "transformation", "weight loss", "muscle gain"],
+      "show_on_page": true,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "gym-group-classes",
+      "category": "Classes",
+      "question": "Are group classes like Zumba, Yoga, and Aerobics available?",
+      "answer": "Yes! Group sessions including Zumba, Aerobics, Yoga, and Power Yoga are offered. Share your WhatsApp number below to receive current batch timings.",
+      "keywords": ["class", "classes", "zumba", "yoga", "power yoga", "crossfit", "hiit", "cardio", "aerobics", "pilates", "boxing", "group"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-facilities",
+      "category": "Facilities",
+      "question": "What equipment and recovery facilities are available?",
+      "answer": "We feature a spacious unisex strength & cardio floor with modern equipment plus dedicated steam and sauna rooms.",
+      "keywords": ["facility", "facilities", "equipment", "machines", "ac", "locker", "lockers", "shower", "steam", "sauna", "changing", "water"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-ladies-hours",
+      "category": "Access",
+      "question": "Is the gym unisex and are female trainers available?",
+      "answer": "Yes, THE GYM Health Planet Rajouri Garden is a unisex fitness center. Ask our desk on WhatsApp regarding female trainer slot availability.",
+      "keywords": ["ladies", "women", "female", "unisex", "separate", "girl", "trainer"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-registration-fee",
+      "category": "Pricing",
+      "question": "Is there any extra admission or registration fee?",
+      "answer": null,
+      "keywords": ["admission", "registration", "joining fee", "hidden", "extra", "deposit"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "gym-freeze",
+      "category": "Policies",
+      "question": "Can I pause or freeze my membership if I travel?",
+      "answer": null,
+      "keywords": ["freeze", "pause", "hold", "travel", "transfer", "cancel", "refund"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-couple-student",
+      "category": "Discounts",
+      "question": "Do you have couple, corporate, or student discounts?",
+      "answer": null,
+      "keywords": ["student", "couple", "friend", "corporate", "discount", "offer", "referral"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "gym-general-trainer",
+      "category": "Training",
+      "question": "Is general floor trainer guidance included in the basic membership?",
+      "answer": null,
+      "keywords": ["general trainer", "floor trainer", "help", "beginner", "guide", "chart", "workout plan"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-parking",
+      "category": "Location",
+      "question": "Is parking available for bikes and cars?",
+      "answer": null,
+      "keywords": ["parking", "car", "bike", "vehicle"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-payment",
+      "category": "Payment",
+      "question": "What payment options are accepted?",
+      "answer": null,
+      "keywords": ["pay", "payment", "upi", "card", "cash", "emi"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-contact",
+      "category": "Contact",
+      "question": "How do I contact the gym directly?",
+      "answer": null,
+      "keywords": ["phone", "call", "number", "whatsapp", "contact", "instagram"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "whatsapp": null,
+    "address": "J-5 Block, Major Sudesh Kumar Marg (Near Kotak Mahindra Bank), Rajouri Garden, New Delhi 110027",
+    "google_maps_url": "https://share.google/6iKz6xrdmp4SIuNen",
+    "instagram": "@thegym_rajourigarden",
+    "hours": "Mon–Sat: 6:00 AM – 10:00 PM (Confirm Sunday hours)"
+  },
+  "knowledge_base": {
+    "summary": "Unisex fitness center in Rajouri Garden offering modern workout equipment, personal training, Zumba, Aerobics, Yoga/Power Yoga, and steam & sauna facilities.",
+    "policies": [
+      "Unisex gym with group fitness batches and personal training options.",
+      "Membership pricing, trial passes, and Sunday hours are confirmed directly by the Rajouri Garden front desk."
+    ],
+    "objection_handlers": [
+      {
+        "keywords": ["expensive", "costly", "discount", "offer", "student", "couple", "annual", "cheaper"],
+        "response": "Quarterly and annual plans usually bring the monthly rate down significantly, and seasonal offers run regularly. Share your name and WhatsApp number and the desk will send current membership deals!"
+      },
+      {
+        "keywords": ["beginner", "never worked out", "fat", "weight loss", "muscle", "scared", "guidance"],
+        "response": "Beginners are always welcome—our trainers help with posture, equipment basics, and weight management goals. Want to leave your Name & WhatsApp number for a tour or trial slot?"
+      },
+      {
+        "keywords": ["crowded", "rush", "peak", "equipment", "wait"],
+        "response": "Morning and evening prime hours are the liveliest, while mid-day slots are much quieter. Share your WhatsApp number if you'd like to schedule a quick floor walkthrough!"
+      }
+    ],
+    "missing_fields": [
+      "Direct branch phone & WhatsApp number",
+      "Monthly / quarterly / annual membership prices",
+      "Admission / registration fee (if any)",
+      "Free trial or day-pass policy",
+      "Sunday exact opening & closing hours",
+      "Couple / student discounts & freeze policy",
+      "Exact Zumba / Yoga batch timings & parking details",
+      "Verified Google customer review quotes"
+    ]
+  },
+  "chatbot": {
+    "mode": "concierge",
+    "assistant_name": "THE GYM Receptionist",
+    "greeting": "Hi! Welcome to **THE GYM Health Planet (Rajouri Garden)**. Ask me about our workout floor, Zumba & Yoga classes, steam/sauna, timings, or tap below to book a visit!",
+    "quick_replies": [
+      "Membership Plans",
+      "Timings & Location",
+      "Personal Training",
+      "Book Free Trial"
+    ],
+    "booking_trigger_keywords": [
+      "trial", "join", "register", "visit", "tour", "book", "slot", "start", "signup", "sign up"
+    ],
+    "lead_capture_prompt": "Let's get you connected with our Rajouri Garden desk! Enter your name and WhatsApp number in the popup so we can share current plans and book your visit.",
+    "llm_endpoint": null,
+    "max_daily_llm_requests": 200
+  }
+}

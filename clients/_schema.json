@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Avanora Demo Factory Client Config",
+  "type": "object",
+  "required": ["meta", "theme", "hero", "services", "faqs", "contact", "knowledge_base", "chatbot"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["slug", "business_name", "niche", "city"],
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "business_name": { "type": "string" },
+        "niche": { "type": "string", "enum": ["salon-spa", "dental-skin-clinic", "gym-fitness", "cafe-restaurant"] },
+        "tagline": { "type": "string" },
+        "city": { "type": "string" },
+        "area": { "type": "string" },
+        "preview_banner_text": { "type": "string" },
+        "created_at": { "type": "string" },
+        "expires_at": { "type": ["string", "null"] }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "required": ["primary_color", "accent_color", "mode"],
+      "properties": {
+        "mode": { "type": "string", "enum": ["light", "dark"] },
+        "primary_color": { "type": "string" },
+        "accent_color": { "type": "string" },
+        "font_style": { "type": "string", "enum": ["modern", "editorial", "bold"] }
+      }
+    },
+    "hero": {
+      "type": "object",
+      "required": ["badge", "headline", "subheadline", "primary_cta_text"],
+      "properties": {
+        "badge": { "type": "string" },
+        "headline": { "type": "string" },
+        "subheadline": { "type": "string" },
+        "primary_cta_text": { "type": "string" },
+        "secondary_cta_text": { "type": "string" },
+        "trust_highlights": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "description"],
+        "properties": {
+          "category": { "type": "string" },
+          "name": { "type": "string" },
+          "price": { "type": ["string", "null"] },
+          "duration": { "type": ["string", "null"] },
+          "description": { "type": "string" },
+          "popular": { "type": "boolean" }
+        }
+      }
+    },
+    "reviews": {
+      "type": "object",
+      "properties": {
+        "rating": { "type": ["number", "string", "null"] },
+        "review_count": { "type": ["string", "null"] },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["author", "quote"],
+            "properties": {
+              "author": { "type": "string" },
+              "rating": { "type": "number" },
+              "quote": { "type": "string" },
+              "service": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "faqs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "question", "keywords"],
+        "properties": {
+          "id": { "type": "string" },
+          "category": { "type": "string" },
+          "question": { "type": "string" },
+          "answer": { "type": ["string", "null"] },
+          "keywords": { "type": "array", "items": { "type": "string" } },
+          "show_on_page": { "type": "boolean" },
+          "trigger_lead_capture": { "type": "boolean" }
+        }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "properties": {
+        "phone": { "type": ["string", "null"] },
+        "whatsapp": { "type": ["string", "null"] },
+        "address": { "type": ["string", "null"] },
+        "google_maps_url": { "type": ["string", "null"] },
+        "instagram": { "type": ["string", "null"] },
+        "hours": { "type": ["string", "null"] }
+      }
+    },
+    "knowledge_base": {
+      "type": "object",
+      "properties": {
+        "summary": { "type": "string" },
+        "policies": { "type": "array", "items": { "type": "string" } },
+        "objection_handlers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "keywords": { "type": "array", "items": { "type": "string" } },
+              "response": { "type": "string" }
+            }
+          }
+        },
+        "missing_fields": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Fields not provided in raw dump; bot refuses to guess these and pivots to WhatsApp capture."
+        }
+      }
+    },
+    "chatbot": {
+      "type": "object",
+      "required": ["mode", "assistant_name", "greeting", "quick_replies"],
+      "properties": {
+        "mode": { "type": "string", "enum": ["concierge", "llm"] },
+        "assistant_name": { "type": "string" },
+        "greeting": { "type": "string" },
+        "quick_replies": { "type": "array", "items": { "type": "string" } },
+        "booking_trigger_keywords": { "type": "array", "items": { "type": "string" } },
+        "lead_capture_prompt": { "type": "string" },
+        "llm_endpoint": { "type": ["string", "null"] },
+        "max_daily_llm_requests": { "type": "integer", "minimum": 10, "default": 200 }
+      }
+    }
+  }
+}

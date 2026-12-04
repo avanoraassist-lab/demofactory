@@ -1,0 +1,179 @@
+{
+  "niche": "salon-spa",
+  "display_name": "Salon, Hair & Spa",
+  "default_theme": {
+    "mode": "light",
+    "primary_color": "#8B5E3C",
+    "accent_color": "#D4A373",
+    "font_style": "editorial"
+  },
+  "default_quick_replies": [
+    "Services & Pricing",
+    "Timings & Location",
+    "Bridal / Party Packages",
+    "Book Appointment"
+  ],
+  "booking_trigger_keywords": [
+    "book", "appointment", "slot", "reserve", "schedule", "visit", "today", "tomorrow", "available", "availability", "confirm"
+  ],
+  "objection_handlers": [
+    {
+      "keywords": ["expensive", "costly", "high price", "discount", "offer", "deal", "cheaper", "budget"],
+      "response": "We use authentic salon-grade products and experienced stylists, and we often have combo/seasonal offers. Share your name and WhatsApp number and our desk will send you our best package options!"
+    },
+    {
+      "keywords": ["hygiene", "clean", "sanitized", "safe", "products", "original", "authentic", "brand"],
+      "response": "We follow strict tool sanitization between every client and use genuine salon-grade products. Want us to confirm the exact product brands for your treatment on WhatsApp?"
+    },
+    {
+      "keywords": ["parking", "metro", "reach", "directions", "far"],
+      "response": "You can check our exact pin on Google Maps in the contact section below, or drop your WhatsApp number and we'll send you the live location pin and parking tips."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "salon-hours",
+      "category": "Timings",
+      "question": "What are your opening hours and off days?",
+      "answer": null,
+      "keywords": ["timing", "timings", "hours", "open", "close", "closing", "when", "sunday", "monday", "tuesday", "holiday", "weekend"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-location",
+      "category": "Location",
+      "question": "Where is the salon located?",
+      "answer": null,
+      "keywords": ["location", "address", "where", "map", "directions", "near", "landmark", "area", "sector", "street"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-haircut-price",
+      "category": "Pricing",
+      "question": "How much does a haircut or hair styling cost?",
+      "answer": null,
+      "keywords": ["haircut", "cut", "trim", "styling", "blowdry", "blow dry", "hair", "price", "cost", "rate", "rates", "charges", "fee", "men", "women", "ladies"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-color-keratin",
+      "category": "Hair Treatments",
+      "question": "Do you offer hair coloring, balayage, keratin, or smoothening?",
+      "answer": null,
+      "keywords": ["color", "colour", "balayage", "highlights", "global", "keratin", "smoothening", "botox", "nanoplastia", "straightening", "spa", "treatment"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-facial-skin",
+      "category": "Skin & Facial",
+      "question": "What facials and skin treatments are available?",
+      "answer": null,
+      "keywords": ["facial", "cleanup", "clean up", "hydra", "hydrafacial", "glow", "tan", "detan", "de-tan", "bleach", "skin", "waxing", "threading", "pedicure", "manicure"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-bridal-makeup",
+      "category": "Makeup & Bridal",
+      "question": "Do you provide bridal or party makeup packages?",
+      "answer": null,
+      "keywords": ["bridal", "bride", "wedding", "party", "makeup", "make up", "hd", "airbrush", "engagement", "sagan", "groom", "draping", "package"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "salon-walkin-appointment",
+      "category": "Booking",
+      "question": "Do I need an appointment or do you accept walk-ins?",
+      "answer": null,
+      "keywords": ["walkin", "walk-in", "walk in", "appointment", "prior", "advance", "wait time", "waiting time"],
+      "show_on_page": true,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "salon-unisex",
+      "category": "General",
+      "question": "Is this a unisex salon or ladies/men only?",
+      "answer": null,
+      "keywords": ["unisex", "ladies", "women", "gents", "men", "female", "male", "kids", "children", "separate"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-home-service",
+      "category": "Services",
+      "question": "Do you offer home service or venue makeup?",
+      "answer": null,
+      "keywords": ["home", "house", "venue", "doorstep", "travel", "outstation"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "salon-payment",
+      "category": "Payment",
+      "question": "What payment methods do you accept?",
+      "answer": null,
+      "keywords": ["pay", "payment", "upi", "gpay", "paytm", "phonepe", "card", "cash", "credit", "debit"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-membership",
+      "category": "Packages",
+      "question": "Do you have monthly memberships or combo packages?",
+      "answer": null,
+      "keywords": ["membership", "combo", "package", "packages", "voucher", "gift", "subscription"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "salon-nails",
+      "category": "Nails",
+      "question": "Do you do nail extensions and gel polish?",
+      "answer": null,
+      "keywords": ["nail", "nails", "extension", "extensions", "gel", "acrylic", "nail art", "polish"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-consultation",
+      "category": "Consultation",
+      "question": "Can I get a hair or skin consultation before choosing a treatment?",
+      "answer": null,
+      "keywords": ["consult", "consultation", "advice", "suggest", "recommend", "hair fall", "dandruff", "acne", "suit"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "salon-reschedule",
+      "category": "Booking",
+      "question": "How do I cancel or reschedule my appointment?",
+      "answer": null,
+      "keywords": ["cancel", "reschedule", "change", "postpone", "refund", "advance"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-contact",
+      "category": "Contact",
+      "question": "How can I call or WhatsApp the salon directly?",
+      "answer": null,
+      "keywords": ["call", "phone", "number", "whatsapp", "contact", "instagram", "dm", "talk", "human"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-parking",
+      "category": "Location",
+      "question": "Is parking available near the salon?",
+      "answer": null,
+      "keywords": ["parking", "car", "bike", "valet"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    }
+  ]
+}

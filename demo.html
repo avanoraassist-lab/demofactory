@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Interactive Business Preview</title>
+  <meta name="description" content="Interactive website preview with AI concierge.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/template.css">
+  <link rel="stylesheet" href="/assets/css/widget.css">
+</head>
+<body>
+  <!-- Subtle Top Preview Banner -->
+  <div id="preview-banner" class="preview-banner">
+    <div class="preview-banner-inner">
+      <span class="preview-dot"></span>
+      <span id="preview-banner-text">Interactive Preview</span>
+      <a id="preview-banner-cta" href="#contact" class="preview-banner-link">Book / Contact →</a>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#" class="brand-name" id="nav-brand">Business Name</a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary btn-sm" id="nav-cta">Book Now</a>
+    </div>
+  </header>
+
+  <main id="app-main">
+    <!-- Loading / Error State -->
+    <section id="state-panel" class="state-panel container">
+      <p id="state-message">Loading interactive preview...</p>
+    </section>
+
+    <div id="site-content" hidden>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span id="hero-badge" class="hero-badge">Local Specialist</span>
+            <h1 id="hero-headline" class="hero-headline">Your Headline Here</h1>
+            <p id="hero-subheadline" class="hero-subheadline">Your subheadline here.</p>
+            <div class="hero-actions">
+              <a id="hero-primary-cta" href="#contact" class="btn btn-primary">Book Appointment</a>
+              <button id="hero-secondary-cta" type="button" class="btn btn-outline">Ask AI Receptionist</button>
+            </div>
+            <div id="hero-highlights" class="trust-row"></div>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-card-label">Quick Info</div>
+            <div class="info-list">
+              <div class="info-item">
+                <span class="info-key">Location</span>
+                <span id="card-location" class="info-val">—</span>
+              </div>
+              <div class="info-item">
+                <span class="info-key">Hours</span>
+                <span id="card-hours" class="info-val">—</span>
+              </div>
+              <div class="info-item">
+                <span class="info-key">Phone / WhatsApp</span>
+                <span id="card-phone" class="info-val">—</span>
+              </div>
+              <div class="info-item">
+                <span class="info-key">Rating</span>
+                <span id="card-rating" class="info-val">—</span>
+              </div>
+            </div>
+            <button id="hero-open-chat" type="button" class="btn btn-soft btn-full">
+              Chat with Receptionist
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-eyebrow">What We Offer</span>
+            <h2 class="section-title">Services & Packages</h2>
+          </div>
+          <div id="services-grid" class="services-grid"></div>
+        </div>
+      </section>
+
+      <!-- Social Proof / Reviews -->
+      <section id="reviews" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-eyebrow">Client Love</span>
+            <h2 id="reviews-title" class="section-title">Trusted by Local Customers</h2>
+          </div>
+          <div id="reviews-grid" class="reviews-grid"></div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="section">
+        <div class="container faq-wrap">
+          <div class="section-head">
+            <span class="section-eyebrow">Common Questions</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+          <div id="faq-list" class="faq-list"></div>
+        </div>
+      </section>
+
+      <!-- Booking CTA & Contact -->
+      <section id="contact" class="section section-alt">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <span class="section-eyebrow">Visit or Message Us</span>
+            <h2 class="section-title" id="contact-heading">Book Your Visit</h2>
+            <p class="contact-sub" id="contact-summary"></p>
+            <div class="contact-details">
+              <div><strong>Address:</strong> <span id="contact-address">—</span></div>
+              <div><strong>Hours:</strong> <span id="contact-hours">—</span></div>
+              <div><strong>Phone:</strong> <a id="contact-phone-link" href="#">—</a></div>
+              <div id="contact-ig-row" hidden><strong>Instagram:</strong> <span id="contact-ig">—</span></div>
+            </div>
+            <div class="contact-links">
+              <a id="contact-maps-btn" href="#" target="_blank" rel="noopener" class="btn btn-outline btn-sm" hidden>Open Google Maps</a>
+              <a id="contact-wa-direct" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm" hidden>Message on WhatsApp</a>
+            </div>
+          </div>
+
+          <form id="booking-form" class="booking-form">
+            <h3>Request Callback / Slot</h3>
+            <p class="form-hint">Send your inquiry directly via WhatsApp in one tap.</p>
+            <label>
+              Your Name
+              <input type="text" id="lead-name" required placeholder="e.g. Aarav Sharma">
+            </label>
+            <label>
+              WhatsApp / Phone Number
+              <input type="tel" id="lead-phone" required placeholder="e.g. +91 98XXXXXXXX">
+            </label>
+            <label>
+              Service / Question
+              <input type="text" id="lead-service" placeholder="e.g. Consultation / Package inquiry">
+            </label>
+            <button type="submit" class="btn btn-primary btn-full">Send Inquiry on WhatsApp</button>
+            <div id="booking-form-status" class="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-copy">© Business Name</span>
+      <span class="footer-credit">Interactive Preview powered by Avanora Concierge</span>
+    </div>
+  </footer>
+
+  <!-- Floating AI Receptionist Mount -->
+  <div id="avn-widget-root"></div>
+
+  <script type="module" src="/assets/js/demo-renderer.js"></script>
+</body>
+</html>

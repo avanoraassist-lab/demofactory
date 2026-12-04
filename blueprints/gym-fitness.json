@@ -1,0 +1,170 @@
+{
+  "niche": "gym-fitness",
+  "display_name": "Gym & Fitness Studio",
+  "default_theme": {
+    "mode": "dark",
+    "primary_color": "#F97316",
+    "accent_color": "#FACC15",
+    "font_style": "bold"
+  },
+  "default_quick_replies": [
+    "Membership Plans",
+    "Timings & Location",
+    "Personal Training",
+    "Book Free Trial"
+  ],
+  "booking_trigger_keywords": [
+    "trial", "join", "register", "visit", "tour", "book", "slot", "start", "signup", "sign up"
+  ],
+  "objection_handlers": [
+    {
+      "keywords": ["expensive", "costly", "discount", "offer", "student", "couple", "annual", "cheaper"],
+      "response": "Quarterly and annual memberships bring the monthly cost down significantly, and we sometimes run seasonal or partner offers. Drop your name and WhatsApp number and we'll send our latest membership deals!"
+    },
+    {
+      "keywords": ["beginner", "never worked out", "fat", "weight loss", "muscle", "scared", "guidance"],
+      "response": "Most of our members started as complete beginners! Our floor trainers guide you through posture, machines, and a starter routine. Want to book a quick tour or trial?"
+    },
+    {
+      "keywords": ["crowded", "rush", "peak", "equipment", "wait"],
+      "response": "Morning (6–9 AM) and evening (6–8:30 PM) are peak hours, while mid-day slots are super peaceful. Share your WhatsApp number if you'd like to drop in for a quick look!"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "gym-hours",
+      "category": "Timings",
+      "question": "What are the gym timings?",
+      "answer": null,
+      "keywords": ["timing", "timings", "hours", "open", "close", "morning", "evening", "night", "sunday", "holiday"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-location",
+      "category": "Location",
+      "question": "Where is the gym located?",
+      "answer": null,
+      "keywords": ["location", "address", "where", "map", "directions", "near", "landmark", "sector", "floor"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-membership-plans",
+      "category": "Pricing",
+      "question": "What are the monthly, quarterly, and annual membership fees?",
+      "answer": null,
+      "keywords": ["fee", "fees", "price", "pricing", "plan", "plans", "membership", "monthly", "quarterly", "yearly", "annual", "cost", "charges", "rate"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-free-trial",
+      "category": "Trial",
+      "question": "Can I take a free trial or day pass before joining?",
+      "answer": null,
+      "keywords": ["trial", "free", "demo", "day pass", "single day", "guest", "try", "visit", "tour"],
+      "show_on_page": true,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "gym-personal-training",
+      "category": "Training",
+      "question": "Do you offer personal training (PT) and diet plans?",
+      "answer": null,
+      "keywords": ["pt", "personal trainer", "personal training", "coach", "diet", "nutrition", "transformation", "weight loss", "muscle gain"],
+      "show_on_page": true,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "gym-group-classes",
+      "category": "Classes",
+      "question": "Are group classes (Zumba, Yoga, CrossFit, HIIT) included?",
+      "answer": null,
+      "keywords": ["class", "classes", "zumba", "yoga", "crossfit", "hiit", "cardio", "aerobics", "pilates", "boxing", "group"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-facilities",
+      "category": "Facilities",
+      "question": "What equipment and facilities (AC, lockers, showers) are available?",
+      "answer": null,
+      "keywords": ["facility", "facilities", "equipment", "machines", "ac", "locker", "lockers", "shower", "steam", "sauna", "changing", "water"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-ladies-hours",
+      "category": "Access",
+      "question": "Is the gym unisex and are there dedicated ladies hours or female trainers?",
+      "answer": null,
+      "keywords": ["ladies", "women", "female", "unisex", "separate", "girl", "trainer"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-registration-fee",
+      "category": "Pricing",
+      "question": "Is there any extra admission or registration fee?",
+      "answer": null,
+      "keywords": ["admission", "registration", "joining fee", "hidden", "extra", "deposit"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-freeze",
+      "category": "Policies",
+      "question": "Can I pause or freeze my membership if I travel?",
+      "answer": null,
+      "keywords": ["freeze", "pause", "hold", "travel", "transfer", "cancel", "refund"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-couple-student",
+      "category": "Discounts",
+      "question": "Do you have couple, corporate, or student discounts?",
+      "answer": null,
+      "keywords": ["student", "couple", "friend", "corporate", "discount", "offer", "referral"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "gym-general-trainer",
+      "category": "Training",
+      "question": "Is general floor trainer guidance included in the basic membership?",
+      "answer": null,
+      "keywords": ["general trainer", "floor trainer", "help", "beginner", "guide", "chart", "workout plan"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-parking",
+      "category": "Location",
+      "question": "Is parking available for bikes and cars?",
+      "answer": null,
+      "keywords": ["parking", "car", "bike", "vehicle"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-payment",
+      "category": "Payment",
+      "question": "What payment options are accepted?",
+      "answer": null,
+      "keywords": ["pay", "payment", "upi", "card", "cash", "emi"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "gym-contact",
+      "category": "Contact",
+      "question": "How do I contact the gym directly?",
+      "answer": null,
+      "keywords": ["phone", "call", "number", "whatsapp", "contact", "instagram"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    }
+  ]
+}

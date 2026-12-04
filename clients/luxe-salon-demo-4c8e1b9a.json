@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "slug": "luxe-salon-demo-4c8e1b9a",
+    "business_name": "Luxe Aura Studio",
+    "niche": "salon-spa",
+    "tagline": "Precision Hair, Keratin & Bridal Makeovers in Rajouri Garden",
+    "city": "New Delhi",
+    "area": "Rajouri Garden",
+    "preview_banner_text": "Interactive Preview built for Luxe Aura Studio",
+    "created_at": "2026-12-04"
+  },
+  "theme": {
+    "mode": "light",
+    "primary_color": "#8B5E3C",
+    "accent_color": "#D4A373",
+    "font_style": "editorial"
+  },
+  "hero": {
+    "badge": "Rajouri Garden · Unisex Hair & Skin Studio",
+    "headline": "Effortless Hair & Bridal Radiance, Tailored to You.",
+    "subheadline": "From signature balayage and keratin smoothening to HD bridal makeovers—book a consultation or ask our virtual receptionist below.",
+    "primary_cta_text": "Book Appointment",
+    "secondary_cta_text": "Ask AI Receptionist",
+    "trust_highlights": [
+      "4.8★ Rated (320+ Google Reviews)",
+      "Senior L'Oréal & Schwarzkopf Stylists",
+      "Walk-ins & Same-Day Slots"
+    ]
+  },
+  "services": [
+    {
+      "category": "Haircut & Styling",
+      "name": "Signature Haircut & Blowdry",
+      "price": "Starts at ₹699",
+      "duration": "45 mins",
+      "description": "Includes personalized consultation, wash, precision cut, and styled finish.",
+      "popular": true
+    },
+    {
+      "category": "Hair Treatments",
+      "name": "Keratin & Nanoplastia Smoothening",
+      "price": "Starts at ₹3,499",
+      "duration": "2.5 hrs",
+      "description": "Frizz-free shine lasting up to 4–6 months using formaldehyde-safe salon formulas.",
+      "popular": true
+    },
+    {
+      "category": "Skin & Glow",
+      "name": "Hydra-Glow Cleanup & De-Tan",
+      "price": "₹1,499",
+      "duration": "60 mins",
+      "description": "Deep pore cleansing, gentle exfoliation, and hydrating serum infusion.",
+      "popular": false
+    },
+    {
+      "category": "Bridal & Makeup",
+      "name": "HD Party & Bridal Makeup",
+      "price": null,
+      "duration": "Custom",
+      "description": "Complete HD or Airbrush bridal packages including hairstyling and draping.",
+      "popular": true
+    }
+  ],
+  "reviews": {
+    "rating": 4.8,
+    "review_count": "320+ reviews",
+    "items": [
+      {
+        "author": "Simran K.",
+        "rating": 5,
+        "quote": "Got my balayage and keratin done here before my sister's wedding. Zero frizz and super natural blend!",
+        "service": "Keratin & Color"
+      },
+      {
+        "author": "Rohan M.",
+        "rating": 5,
+        "quote": "Clean studio, polite staff, and no pushy upselling. My go-to spot in Rajouri Garden.",
+        "service": "Haircut & Beard"
+      },
+      {
+        "author": "Ananya V.",
+        "rating": 5,
+        "quote": "Booked my engagement makeup last minute and they nailed the soft glam look.",
+        "service": "Party Makeup"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "salon-hours",
+      "category": "Timings",
+      "question": "What are your opening hours and off days?",
+      "answer": "We are open Tuesday to Sunday from 10:30 AM to 8:30 PM. We remain closed on Mondays.",
+      "keywords": ["timing", "timings", "hours", "open", "close", "closing", "when", "sunday", "monday", "tuesday", "holiday", "weekend"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-location",
+      "category": "Location",
+      "question": "Where is the salon located?",
+      "answer": "We are at J-12, Main Market, Rajouri Garden, New Delhi (a 3-minute walk from Rajouri Garden Metro Gate 2).",
+      "keywords": ["location", "address", "where", "map", "directions", "near", "landmark", "area", "sector", "street", "metro"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-haircut-price",
+      "category": "Pricing",
+      "question": "How much does a haircut or hair styling cost?",
+      "answer": "Signature haircuts with wash and blowdry start at ₹699 (men's cut starts at ₹399).",
+      "keywords": ["haircut", "cut", "trim", "styling", "blowdry", "blow dry", "hair", "price", "cost", "rate", "rates", "charges", "fee", "men", "women", "ladies"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-color-keratin",
+      "category": "Hair Treatments",
+      "question": "Do you offer hair coloring, balayage, keratin, or smoothening?",
+      "answer": "Yes! Keratin and Nanoplastia treatments start at ₹3,499 depending on hair length and density. Balayage and global color quotes are shared after a quick strand check.",
+      "keywords": ["color", "colour", "balayage", "highlights", "global", "keratin", "smoothening", "botox", "nanoplastia", "straightening", "spa", "treatment"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-facial-skin",
+      "category": "Skin & Facial",
+      "question": "What facials and skin treatments are available?",
+      "answer": "We offer Hydra-Glow Cleanups (₹1,499), de-tan rituals, waxing, manicure, and pedicure services.",
+      "keywords": ["facial", "cleanup", "clean up", "hydra", "hydrafacial", "glow", "tan", "detan", "de-tan", "bleach", "skin", "waxing", "threading", "pedicure", "manicure"],
+      "show_on_page": true,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-bridal-makeup",
+      "category": "Makeup & Bridal",
+      "question": "Do you provide bridal or party makeup packages?",
+      "answer": null,
+      "keywords": ["bridal", "bride", "wedding", "party", "makeup", "make up", "hd", "airbrush", "engagement", "sagan", "groom", "draping", "package"],
+      "show_on_page": false,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "salon-walkin-appointment",
+      "category": "Booking",
+      "question": "Do I need an appointment or do you accept walk-ins?",
+      "answer": "Both walk-ins and appointments are welcome! For weekend slots or keratin/makeup sessions, we recommend booking ahead.",
+      "keywords": ["walkin", "walk-in", "walk in", "appointment", "prior", "advance", "wait time", "waiting time"],
+      "show_on_page": true,
+      "trigger_lead_capture": true
+    },
+    {
+      "id": "salon-unisex",
+      "category": "General",
+      "question": "Is this a unisex salon or ladies/men only?",
+      "answer": "Luxe Aura Studio is a unisex hair and skin studio with dedicated private rooms for skin and bridal services.",
+      "keywords": ["unisex", "ladies", "women", "gents", "men", "female", "male", "kids", "children", "separate"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    },
+    {
+      "id": "salon-payment",
+      "category": "Payment",
+      "question": "What payment methods do you accept?",
+      "answer": "We accept UPI (GPay, PhonePe, Paytm), debit/credit cards, and cash.",
+      "keywords": ["pay", "payment", "upi", "gpay", "paytm", "phonepe", "card", "cash", "credit", "debit"],
+      "show_on_page": false,
+      "trigger_lead_capture": false
+    }
+  ],
+  "contact": {
+    "phone": "+91 98100 00000",
+    "whatsapp": "+91 98100 00000",
+    "address": "J-12, Main Market, Rajouri Garden, New Delhi 110027",
+    "google_maps_url": "https://maps.google.com/?q=Rajouri+Garden+New+Delhi",
+    "instagram": "@luxeaura.studio",
+    "hours": "Tue–Sun: 10:30 AM – 8:30 PM (Closed Mon)"
+  },
+  "knowledge_base": {
+    "summary": "Unisex hair, keratin, skin, and bridal studio in Rajouri Garden, New Delhi.",
+    "policies": [
+      "Closed on Mondays.",
+      "Exact bridal makeup and long-hair color quotes depend on look & length."
+    ],
+    "objection_handlers": [
+      {
+        "keywords": ["expensive", "costly", "high price", "discount", "offer", "deal", "cheaper", "budget"],
+        "response": "We use authentic L'Oréal and Schwarzkopf formulas and regularly run weekday combo deals. Share your name and WhatsApp number and our desk will text you current offers!"
+      },
+      {
+        "keywords": ["hygiene", "clean", "sanitized", "safe", "products", "original", "authentic", "brand"],
+        "response": "We sanitize tools between every guest and use 100% genuine salon-grade products opened in front of you."
+      }
+    ],
+    "missing_fields": [
+      "Bridal makeup exact package pricing",
+      "Home service availability",
+      "Nail extension pricing"
+    ]
+  },
+  "chatbot": {
+    "mode": "concierge",
+    "assistant_name": "Luxe Aura Receptionist",
+    "greeting": "Hi! Welcome to Luxe Aura Studio. Ask me about haircuts, keratin pricing, timings, or tap below to book a slot!",
+    "quick_replies": [
+      "Services & Pricing",
+      "Timings & Location",
+      "Bridal Makeup",
+      "Book Appointment"
+    ],
+    "booking_trigger_keywords": [
+      "book", "appointment", "slot", "reserve", "schedule", "visit", "today", "tomorrow", "available", "availability", "confirm"
+    ],
+    "lead_capture_prompt": "Let's confirm that with our desk! Enter your name and WhatsApp number below and we'll message you right away.",
+    "llm_endpoint": null
+  }
+}

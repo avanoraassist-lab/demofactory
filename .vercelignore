@@ -1,0 +1,6 @@
+private/
+blueprints/
+tests/
+.env
+.env.*
+server.mjs

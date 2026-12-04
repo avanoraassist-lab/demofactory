@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    { "source": "/clients/index.json", "destination": "/404.html" },
+    { "source": "/clients/_schema.json", "destination": "/404.html" },
+    { "source": "/blueprints/(.*)", "destination": "/404.html" },
+    { "source": "/private/(.*)", "destination": "/404.html" },
+    { "source": "/lib/(.*)", "destination": "/404.html" },
+    { "source": "/tests/(.*)", "destination": "/404.html" },
+    { "source": "/demo/:slug", "destination": "/demo.html" },
+    { "source": "/demo/:slug/", "destination": "/demo.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'self';"
+        }
+      ]
+    }
+  ]
+}
